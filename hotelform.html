@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Room Booking Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        .container {
+            width: 350px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 2px solid black;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: inline-block;
+            width: 120px;
+            text-align: right;
+            margin: 8px 0;
+        }
+
+        input, select {
+            width: 130px;
+            padding: 3px;
+        }
+
+        textarea {
+            width: 250px;
+            height: 45px;
+            margin-top: 5px;
+        }
+
+        button {
+            margin-top: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Hotel Room Booking Form</h2>
+
+        <form>
+
+            <label>Full Name:</label>
+            <input type="text" required>
+            <br>
+
+            <label>Email:</label>
+            <input type="email" required>
+            <br>
+
+            <label>Phone:</label>
+            <input type="tel" required>
+            <br>
+
+            <label>Check-in Date:</label>
+            <input type="date" required>
+            <br>
+
+            <label>Check-out Date:</label>
+            <input type="date" required>
+            <br>
+
+            <label>Room Type:</label>
+            <select required>
+                <option>Single Room</option>
+                <option>Double Room</option>
+                <option>Deluxe Room</option>
+                <option>Suite Room</option>
+            </select>
+            <br>
+
+            <label>Number of Guests:</label>
+            <input type="number" min="1" required>
+            <br>
+
+            <p>Special Requests:</p>
+
+            <textarea placeholder="Enter your requests"></textarea>
+            <br>
+
+            <button type="submit">Book Now</button>
+
+            <button type="reset">Reset Form</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
