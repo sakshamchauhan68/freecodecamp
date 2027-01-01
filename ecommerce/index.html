@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHRONO LUXE | Luxury Watches</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation: the checkbox opens the mobile menu without JavaScript -->
+  <header class="nav">
+    <a class="brand" href="#home">CHRONO LUXE</a>
+    <input type="checkbox" id="menu" aria-label="Open menu">
+    <label for="menu" class="burger"><span></span></label>
+    <nav>
+      <a href="#collection">Watches</a><a href="#categories">Categories</a><a href="#story">Our story</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn" type="button" id="open-cart">Cart (<span id="count">0</span>)</button>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <h1>Time, finished by hand.</h1>
+        <p>Quietly striking watches in black and champagne gold, designed to be worn for decades.</p>
+        <a class="button" href="#collection">View the collection</a>
+      </div>
+      <div class="hero-stage"><div class="watch hero-watch" aria-hidden="true"><i class="strap top"></i><i class="strap bottom"></i><i class="crown"></i><div class="case"><div class="dial"><b class="logo">CL</b><i class="hand hour"></i><i class="hand minute"></i><i class="hand second"></i><i class="pin"></i></div></div></div></div>
+    </section>
+    <section id="collection">
+      <h2>The collection</h2>
+      <div class="grid">
+        <article class="card" id="dress"><div class="stage"><div class="watch ivory" aria-hidden="true"><i class="strap top"></i><i class="strap bottom"></i><i class="crown"></i><div class="case"><div class="dial"><b class="logo">CL</b><i class="hand hour"></i><i class="hand minute"></i><i class="hand second"></i><i class="pin"></i></div></div></div></div><h3>Aurum Classic</h3><p>A slim gold case with an ivory dial, made for formal evenings.</p><div class="buy"><strong>₹1,24,999</strong><button class="button add" type="button">Add to cart</button></div></article>
+        <article class="card" id="sport"><div class="stage"><div class="watch blue" aria-hidden="true"><i class="strap top"></i><i class="strap bottom"></i><i class="crown"></i><div class="case"><div class="dial"><b class="logo">CL</b><i class="hand hour"></i><i class="hand minute"></i><i class="hand second"></i><i class="pin"></i></div></div></div></div><h3>Meridian Sport</h3><p>A midnight blue dial and dark strap built for busy days.</p><div class="buy"><strong>₹98,499</strong><button class="button add" type="button">Add to cart</button></div></article>
+        <article class="card" id="heritage"><div class="stage"><div class="watch green" aria-hidden="true"><i class="strap top"></i><i class="strap bottom"></i><i class="crown"></i><div class="case"><div class="dial"><b class="logo">CL</b><i class="hand hour"></i><i class="hand minute"></i><i class="hand second"></i><i class="pin"></i></div></div></div></div><h3>Verdant Heritage</h3><p>A deep green dial on tan leather, inspired by vintage pieces.</p><div class="buy"><strong>₹1,49,999</strong><button class="button add" type="button">Add to cart</button></div></article>
+      </div>
+    </section>
+    <section id="categories"><h2>Find your style</h2><div class="categories"><a href="#dress"><span>Dress</span>For occasions</a><a href="#sport"><span>Sport</span>For movement</a><a href="#heritage"><span>Heritage</span>For collectors</a></div></section>
+    <section class="story" id="story"><h2>Made to be handed down</h2><p>CHRONO LUXE began with a simple idea: a watch should outlast trends. Every design starts with a clear dial and balanced proportions, then adds only what earns its place. The result is a timepiece that feels right today and will still feel right when someone else wears it.</p></section>
+  </main>
+  <footer id="contact"><a class="brand" href="#home">CHRONO LUXE</a><p><a href="mailto:hello@example.com">hello@example.com</a></p><p>© 2026 CHRONO LUXE. A concept project; products and prices are fictional.</p></footer>
+  <dialog id="cart">
+    <button type="button" class="close" id="close-cart">Close</button><h3>Your cart</h3><ul id="items"></ul><p class="total">Total: <strong id="total">₹0</strong></p>
+    <form id="checkout"><p class="note">Demo checkout: no money is taken and no order is sent.</p><label>Full name <input required autocomplete="name"></label><label>Mobile number <input required type="tel" pattern="[0-9]{10}" title="10 digits"></label><label>Address <textarea required rows="2"></textarea></label><label>PIN code <input required inputmode="numeric" pattern="[0-9]{6}" title="6 digits"></label><fieldset><legend>Payment method</legend><label><input type="radio" name="pay" value="UPI" checked> UPI</label><label><input type="radio" name="pay" value="Card"> Credit or debit card</label><label><input type="radio" name="pay" value="Cash on delivery"> Cash on delivery</label></fieldset><button class="button" type="submit">Place demo order</button></form><p id="message" role="status"></p>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
